@@ -1,0 +1,17 @@
+C:\Users\Mostafa\source\repos\Assignments\OOPSessionThreeAssignment\bin\Debug\net10.0\OOPSessionThreeAssignment.exe
+C:\Users\Mostafa\source\repos\Assignments\OOPSessionThreeAssignment\bin\Debug\net10.0\OOPSessionThreeAssignment.deps.json
+C:\Users\Mostafa\source\repos\Assignments\OOPSessionThreeAssignment\bin\Debug\net10.0\OOPSessionThreeAssignment.runtimeconfig.json
+C:\Users\Mostafa\source\repos\Assignments\OOPSessionThreeAssignment\bin\Debug\net10.0\OOPSessionThreeAssignment.runtimeconfig.dev.json
+C:\Users\Mostafa\source\repos\Assignments\OOPSessionThreeAssignment\bin\Debug\net10.0\OOPSessionThreeAssignment.dll
+C:\Users\Mostafa\source\repos\Assignments\OOPSessionThreeAssignment\bin\Debug\net10.0\OOPSessionThreeAssignment.pdb
+C:\Users\Mostafa\source\repos\Assignments\OOPSessionThreeAssignment\obj\Debug\net10.0\OOPSessionThreeAssignment.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Mostafa\source\repos\Assignments\OOPSessionThreeAssignment\obj\Debug\net10.0\OOPSessionThreeAssignment.AssemblyInfoInputs.cache
+C:\Users\Mostafa\source\repos\Assignments\OOPSessionThreeAssignment\obj\Debug\net10.0\OOPSessionThreeAssignment.AssemblyInfo.cs
+C:\Users\Mostafa\source\repos\Assignments\OOPSessionThreeAssignment\obj\Debug\net10.0\OOPSessionThreeAssignment.csproj.CoreCompileInputs.cache
+C:\Users\Mostafa\source\repos\Assignments\OOPSessionThreeAssignment\obj\Debug\net10.0\OOPSessionThreeAssignment.sourcelink.json
+C:\Users\Mostafa\source\repos\Assignments\OOPSessionThreeAssignment\obj\Debug\net10.0\OOPSessionThreeAssignment.dll
+C:\Users\Mostafa\source\repos\Assignments\OOPSessionThreeAssignment\obj\Debug\net10.0\refint\OOPSessionThreeAssignment.dll
+C:\Users\Mostafa\source\repos\Assignments\OOPSessionThreeAssignment\obj\Debug\net10.0\OOPSessionThreeAssignment.pdb
+C:\Users\Mostafa\source\repos\Assignments\OOPSessionThreeAssignment\obj\Debug\net10.0\OOPSessionThreeAssignment.genruntimeconfig.cache
+C:\Users\Mostafa\source\repos\Assignments\OOPSessionThreeAssignment\obj\Debug\net10.0\ref\OOPSessionThreeAssignment.dll
+C:\Users\Mostafa\source\repos\Assignments\OOPSessionThreeAssignment\obj\Debug\net10.0\OOPSessi.EE89BE97.Up2Date
